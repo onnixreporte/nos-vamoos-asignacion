@@ -1,0 +1,17 @@
+﻿services:
+  - type: web
+    name: fortai-api
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: SELF_PING_ENABLED
+        value: "true"
+      - key: SELF_PING_URL
+        value: https://agent-count-fortai.onrender.com/healthz
+      - key: SELF_PING_INTERVAL_MS
+        value: "840000"

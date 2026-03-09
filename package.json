@@ -1,0 +1,15 @@
+﻿{
+    "name":  "fortai-api",
+    "version":  "1.0.0",
+    "description":  "Mini app para almacenar y modificar un estado simple",
+    "main":  "server.js",
+    "scripts":  {
+                    "start":  "node server.js"
+                },
+    "dependencies":  {
+                         "express":  "^4.19.2"
+                     },
+    "engines":  {
+                    "node":  "\u003e=18"
+                }
+}
